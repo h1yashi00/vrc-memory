@@ -1,0 +1,191 @@
+:root {
+  color-scheme: dark;
+  --bg: #12141a;
+  --panel: #1b1f2a;
+  --line: #2c3344;
+  --text: #eef1f7;
+  --muted: #9aa3b5;
+  --accent: #7aa2ff;
+  --danger: #ff6b7a;
+  --ok: #7ddeb0;
+  font-family: "Hiragino Sans", "Noto Sans JP", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  min-height: 100%;
+  background: var(--bg);
+  color: var(--text);
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+.app,
+.consent,
+.boot {
+  padding: 16px;
+}
+
+header,
+.brand {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  justify-content: space-between;
+}
+
+h1 {
+  margin: 0;
+  font-size: 18px;
+}
+
+h2 {
+  margin: 0 0 8px;
+  font-size: 14px;
+}
+
+p {
+  margin: 6px 0;
+}
+
+.rec {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: #5c6478;
+  display: inline-block;
+}
+
+.rec.on,
+.rec-dot {
+  background: var(--danger);
+  box-shadow: 0 0 0 4px rgb(255 107 122 / 20%);
+}
+
+nav,
+.row {
+  display: flex;
+  gap: 8px;
+}
+
+.row.wrap {
+  flex-wrap: wrap;
+}
+
+nav {
+  margin: 12px 0;
+}
+
+button {
+  border: 0;
+  border-radius: 10px;
+  padding: 8px 12px;
+  background: var(--panel);
+  cursor: pointer;
+}
+
+button.primary,
+nav button.active {
+  background: var(--accent);
+  color: #10131a;
+}
+
+button.danger {
+  background: var(--danger);
+  color: #16080b;
+}
+
+button.ghost,
+button.link {
+  background: transparent;
+  border: 1px solid var(--line);
+}
+
+button.link {
+  text-align: left;
+  width: 100%;
+}
+
+input,
+textarea {
+  width: 100%;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 8px 10px;
+}
+
+form {
+  display: flex;
+  gap: 8px;
+}
+
+.field {
+  display: grid;
+  gap: 6px;
+  margin: 12px 0;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.log {
+  list-style: none;
+  padding: 0;
+  margin: 12px 0 0;
+  max-height: 280px;
+  overflow: auto;
+}
+
+.log li,
+.card {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 8px 10px;
+  margin-bottom: 8px;
+}
+
+time,
+.hint,
+.count,
+.keys,
+.muted {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.publish {
+  margin-top: 16px;
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
+}
+
+footer {
+  margin-top: 16px;
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
+}
+
+.ok {
+  color: var(--ok);
+}
+
+.err {
+  color: var(--danger);
+}
+
+.consent {
+  display: grid;
+  gap: 8px;
+}
